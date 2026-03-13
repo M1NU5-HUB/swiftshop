@@ -1,0 +1,5 @@
+{
+  "name": "SwiftShop",
+  "description": "A modern ecommerce shopping application with real-time cart updates, product catalog, and secure authentication.",
+  "requestFramePermissions": []
+}
